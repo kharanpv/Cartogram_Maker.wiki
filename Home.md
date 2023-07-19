@@ -6,7 +6,7 @@ Learn how to help contribute and improve the project [here](wiki/Contributing)!
 
 Frequently Asked Questions can be found [here]()!
 
-# Support Contacts: 
+# Support Contacts
 
 Prateek Kharangate: 
 - [LinkedIn](https://www.linkedin.com/in/prateek-kharangate/)
