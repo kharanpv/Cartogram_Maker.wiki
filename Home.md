@@ -4,7 +4,7 @@ Get started with the application [here](wiki/Getting-Started)!
 
 Learn how to help contribute and improve the project [here](wiki/Contributing)!
 
-Frequently Asked Questions can be found [here]()!
+Frequently Asked Questions can be found [here](wiki/FAQs)!
 
 # Support Contacts
 
