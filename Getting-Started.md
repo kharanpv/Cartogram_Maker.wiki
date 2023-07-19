@@ -1,6 +1,25 @@
 # Cartogram Maker Tutorial
 ## Installing the Application
-TODO: Figure out (hypothetical) distribution. [Ideas: Homebrew cask? Apt package? Website download?]
+### Requirements
+- [Git](https://git-scm.com/)
+- [Python](https://www.python.org/)
+  - Python 3.11 or higher
+  - Python [Tkinter](https://docs.python.org/3/library/tkinter.html) must also be installed
+- [Poetry](https://python-poetry.org/)
+### Instructions:
+1. Clone the git repository
+```
+git clone https://github.com/kharanpv/Cartogram_Maker.git
+```
+2. Install all dependencies
+```
+poetry install
+```
+3. Run the application
+```
+poetry run main-app
+```
+
 ## Opening the Application
 When you first open the application, you will be greeted with the following screen (seen below). On this screen, you will see a button to create a new cartogram on the left. On the right, you will see a list of all previous cartogram projects that have been loaded into the application (these files are currently in JSON format at the time of writing but may be subject to change). You are given the option to [view](#view), [edit](#edit), and [download](#download) each project.
 
