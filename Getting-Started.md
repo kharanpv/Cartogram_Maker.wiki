@@ -67,4 +67,8 @@ To download a previous cartogram project that you have created or downloaded, cl
 
 ## Error Messages
 ### Unfinished Map
+This error means that either there is an open polygon in the map or a polygon does not have an associated value. Double-check that all polygons are closed and have data values associated with them.
+![image](https://github.com/kharanpv/Cartogram_Maker/assets/51800848/3406286b-914d-4242-9249-ae5a93b89054)
 ### Invalid JSON structure
+This error means that the JSON structure provided to the application is invalid. Double-check that the JSON format is complete and follows the specification given by the Cartogram Maker.
+![image](https://github.com/kharanpv/Cartogram_Maker/assets/51800848/9a7e4e92-c3b1-4ae4-a551-aca0775e5906)
