@@ -13,4 +13,4 @@ The Cartogram Maker is open-sourced, so it's completely free for everyone
 The primary purpose of the Cartogram Maker is to create static cartograms for visual representation. While some platforms may offer interactive features, such as tooltips or hover effects, our app doesn't have the functionality of creating interactive maps. 
 
 ## How can I get support if I encounter issues while using the Cartogram Maker? 
-You can navigate to our Homepage for our contacts to get support.
+You can navigate to our Homepage and get our contacts to get support.
