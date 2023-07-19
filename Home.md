@@ -15,3 +15,7 @@ Prateek Kharangate:
 Cat Luong
 - [LinkedIn](https://www.linkedin.com/in/catluong1602/)
 - [Github](https://github.com/CatLuong0106)
+
+Jaran Chao
+- [LinkedIn](https://www.linkedin.com/in/jaranchao/)
+- [Github](https://github.com/JarnaChao09)
