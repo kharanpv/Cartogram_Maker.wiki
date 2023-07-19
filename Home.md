@@ -1,0 +1,7 @@
+Welcome to the Cartogram Maker wiki!
+
+Get started with the application [here]()!
+
+Learn how to help contribute and improve the project [here]()!
+
+Frequently Asked questions can be found [here]()!
