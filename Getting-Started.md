@@ -64,3 +64,7 @@ To edit a previous cartogram project that you have created or downloaded, click 
 To download a previous cartogram project that you have created or downloaded, click on the "Download" button to download the cartogram. It will download the original map and the generated cartogram in the specified file format to your computer's download folder.
 
 > The two supported file formats currently are PNG and SVG file types.
+
+## Error Messages
+### Unfinished Map
+### Invalid JSON structure
