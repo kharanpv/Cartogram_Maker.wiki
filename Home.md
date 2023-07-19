@@ -1,6 +1,6 @@
 Welcome to the Cartogram Maker wiki!
 
-Get started with the application [here](#Getting-Started)!
+Get started with the application [here](Getting-Started)!
 
 Learn how to help contribute and improve the project [here]()!
 
